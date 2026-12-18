@@ -1,0 +1,5 @@
+com\techforge\ProductInventoryManagement\repository\ProductRepository.class
+com\techforge\ProductInventoryManagement\controller\ProductController.class
+com\techforge\ProductInventoryManagement\entity\Product.class
+com\techforge\ProductInventoryManagement\ProductInventoryManagementApplication.class
+com\techforge\ProductInventoryManagement\service\ProductService.class
